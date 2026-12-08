@@ -12,6 +12,7 @@ dependencies = [
   "scipy>=1.14",
   "s3fs>=2024.6",
   "zarr==3.4.2",
+  "matplotlib>=3.11.2",
 ]
 
 [tool.uv]

@@ -1,0 +1,11 @@
+{
+  "dataset_id": "whole_brain_atlas_test__astrocyte__Thalamus__Isocortex",
+  "normalization_id": "log_median",
+  "method_id": "no_change",
+  "metric_ids": [
+    "energy_distance"
+  ],
+  "metric_values": [
+    2.208775435182411
+  ]
+}
