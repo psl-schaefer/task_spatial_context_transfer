@@ -1,0 +1,223 @@
+== integrity
+                                                                 check  n_problems
+                                                      duplicated_keys           0
+                                     nonfinite_values_among_succeeded           0
+                                                   runs_not_succeeded          24
+                                            metrics_without_direction           0
+                                 missing_or_duplicated_control_scores           0
+                                             invalid_control_ordering           0
+                                       degenerate_scaling_denominator           0
+negative_reference_not_strictly_positive (relative % undefined there)           2
+
+== relative to no_change
+           dataset_id         method_id       metric_id   value  no_change  relative_change_pct_signed  scaled_unclipped  n_split_evaluations_worse verdict_vs_no_change
+           astrocyte        mean_shift energy_distance 10.5178     2.2088                    376.1807           -3.8054                         10                worse
+           astrocyte     ct_mean_shift energy_distance  1.3134     2.2088                    -40.5354            0.4101                          0               better
+           astrocyte  ridge_expression energy_distance  2.1426     2.2088                     -2.9943            0.0303                          0               better
+           astrocyte ridge_composition energy_distance  2.2174     2.2088                      0.3910           -0.0040                         10                worse
+           astrocyte        mean_shift             mse  0.7655     0.1130                    577.6751           -6.0509                         10                worse
+           astrocyte     ct_mean_shift             mse  0.0773     0.1130                    -31.5889            0.3309                          0               better
+           astrocyte  ridge_expression             mse  0.1090     0.1130                     -3.4778            0.0364                          0               better
+           astrocyte ridge_composition             mse  0.1133     0.1130                      0.2965           -0.0031                         10                worse
+           astrocyte        mean_shift   pearson_delta  0.2790     0.0000                         NaN            0.2918                          0               better
+           astrocyte     ct_mean_shift   pearson_delta  0.6368     0.0000                         NaN            0.6659                          0               better
+           astrocyte  ridge_expression   pearson_delta  0.2217     0.0000                         NaN            0.2318                          0               better
+           astrocyte ridge_composition   pearson_delta -0.0870     0.0000                         NaN           -0.0910                         10                worse
+glutamatergic-neuron        mean_shift energy_distance  2.5257     7.6292                    -66.8945            0.6864                          0               better
+glutamatergic-neuron     ct_mean_shift energy_distance  4.5222     7.6292                    -40.7248            0.4179                          0               better
+glutamatergic-neuron  ridge_expression energy_distance  6.5519     7.6292                    -14.1203            0.1449                          0               better
+glutamatergic-neuron ridge_composition energy_distance  7.5136     7.6292                     -1.5155            0.0156                          0               better
+glutamatergic-neuron        mean_shift             mse  0.2612     0.4414                    -40.8185            0.4241                          0               better
+glutamatergic-neuron     ct_mean_shift             mse  0.2411     0.4414                    -45.3698            0.4714                          0               better
+glutamatergic-neuron  ridge_expression             mse  0.3623     0.4414                    -17.9257            0.1862                          0               better
+glutamatergic-neuron ridge_composition             mse  0.4306     0.4414                     -2.4445            0.0254                          0               better
+glutamatergic-neuron        mean_shift   pearson_delta  0.7809     0.0000                         NaN            0.8000                          0               better
+glutamatergic-neuron     ct_mean_shift   pearson_delta  0.8089     0.0000                         NaN            0.8286                          0               better
+glutamatergic-neuron  ridge_expression   pearson_delta  0.5098     0.0000                         NaN            0.5222                          0               better
+glutamatergic-neuron ridge_composition   pearson_delta  0.3621     0.0000                         NaN            0.3709                          0               better
+
+== violations
+           dataset_id       metric_id  n_methods  n_worse_point_estimate  n_worse_consistently  n_indistinguishable  max_severity_scaled_units
+           astrocyte energy_distance          4                       2                     2                    0                     3.8054
+           astrocyte             mse          4                       2                     2                    0                     6.0509
+           astrocyte   pearson_delta          4                       1                     1                    0                     0.0910
+glutamatergic-neuron energy_distance          4                       0                     0                    0                     0.0000
+glutamatergic-neuron             mse          4                       0                     0                    0                     0.0000
+glutamatergic-neuron   pearson_delta          4                       0                     0                    0                     0.0000
+
+== OpenProblems QC vs report vs independent
+           method_id       metric_id  value_rounded_4dp  openproblems_qc_scaled  openproblems_report_scaled   value  independent_scaled  report_minus_independent  is_control
+technical_duplicate energy_distance             0.0253                       1                      1.0000     NaN              1.0000                    0.0000        True
+         mean_shift energy_distance            10.5178                       1                     -3.8054 10.5178             -3.8054                    0.0001       False
+          no_change energy_distance             2.2088                       1                      0.0000     NaN              0.0000                    0.0000        True
+  ridge_composition energy_distance             2.2174                       1                     -0.0039  2.2174             -0.0040                    0.0000       False
+   ridge_expression energy_distance             2.1426                       1                      0.0303  2.1426              0.0303                    0.0000       False
+      ct_mean_shift energy_distance             1.3134                       1                      0.4101  1.3134              0.4101                    0.0000       False
+technical_duplicate             mse             0.0051                       1                      1.0000     NaN              1.0000                    0.0000        True
+         mean_shift             mse             0.7655                       1                     -6.0473  0.7655             -6.0509                    0.0037       False
+          no_change             mse             0.1130                       1                      0.0000     NaN              0.0000                    0.0000        True
+  ridge_composition             mse             0.1133                       1                     -0.0028  0.1133             -0.0031                    0.0003       False
+   ridge_expression             mse             0.1090                       1                      0.0371  0.1090              0.0364                    0.0006       False
+      ct_mean_shift             mse             0.0773                       1                      0.3309  0.0773              0.3309                   -0.0000       False
+technical_duplicate   pearson_delta             0.9562                       1                      1.0000     NaN              1.0000                    0.0000        True
+         mean_shift   pearson_delta             0.2790                       1                      0.2918  0.2790              0.2918                   -0.0000       False
+          no_change   pearson_delta             0.0000                       1                      0.0000     NaN              0.0000                    0.0000        True
+  ridge_composition   pearson_delta            -0.0870                       1                     -0.0910 -0.0870             -0.0910                   -0.0000       False
+   ridge_expression   pearson_delta             0.2217                       1                      0.2319  0.2217              0.2318                    0.0000       False
+      ct_mean_shift   pearson_delta             0.6368                       1                      0.6660  0.6368              0.6659                    0.0000       False
+
+== candidate floors
+           dataset_id               candidate_id       metric_id  mean    sd    min   max  no_change  ratio_to_no_change  frac_seeds_worse_than_no_change  frac_seeds_worse_than_technical_duplicate  no_change_position_if_floor_mean  no_change_position_if_floor_sd  mean_n_methods_below_floor_of_4
+           astrocyte oracle_permuted_true_shift energy_distance 3.151 0.529  2.121 3.982      2.209               1.427                              0.9                                        1.0                             0.281                           0.138                              1.2
+           astrocyte oracle_permuted_true_shift             mse 0.190 0.026  0.141 0.232      0.113               1.679                              1.0                                        1.0                             0.405                           0.090                              1.0
+           astrocyte oracle_permuted_true_shift   pearson_delta 0.033 0.134 -0.194 0.277      0.000                 NaN                              0.4                                        1.0                            -0.057                           0.163                              0.9
+           astrocyte             permuted_shift energy_distance 2.855 0.148  2.568 3.091      2.209               1.293                              1.0                                        1.0                             0.227                           0.042                              1.0
+           astrocyte             permuted_shift             mse 0.170 0.008  0.158 0.180      0.113               1.505                              1.0                                        1.0                             0.345                           0.030                              1.0
+           astrocyte             permuted_shift   pearson_delta 0.021 0.061 -0.056 0.105      0.000                 NaN                              0.4                                        1.0                            -0.027                           0.067                              1.0
+           astrocyte      permuted_shift_binned energy_distance 2.847 0.409  2.216 3.496      2.209               1.289                              1.0                                        1.0                             0.211                           0.113                              1.1
+           astrocyte      permuted_shift_binned             mse 0.177 0.024  0.129 0.217      0.113               1.565                              1.0                                        1.0                             0.360                           0.098                              1.0
+           astrocyte      permuted_shift_binned   pearson_delta 0.067 0.144 -0.182 0.335      0.000                 NaN                              0.2                                        1.0                            -0.102                           0.191                              1.0
+           astrocyte            wrong_cell_type energy_distance 6.253 0.083  6.125 6.399      2.209               2.831                              1.0                                        1.0                             0.649                           0.005                              1.0
+           astrocyte            wrong_cell_type             mse 0.375 0.005  0.369 0.384      0.113               3.322                              1.0                                        1.0                             0.709                           0.004                              1.0
+           astrocyte            wrong_cell_type   pearson_delta 0.264 0.003  0.261 0.270      0.000                 NaN                              0.0                                        1.0                            -0.382                           0.006                              2.0
+glutamatergic-neuron oracle_permuted_true_shift energy_distance 4.820 0.481  3.859 5.424      7.629               0.632                              0.0                                        1.0                            -0.624                           0.185                              2.2
+glutamatergic-neuron oracle_permuted_true_shift             mse 0.340 0.032  0.295 0.379      0.441               0.771                              0.0                                        1.0                            -0.324                           0.134                              1.7
+glutamatergic-neuron oracle_permuted_true_shift   pearson_delta 0.558 0.044  0.501 0.622      0.000                 NaN                              0.0                                        1.0                            -1.356                           0.256                              1.9
+glutamatergic-neuron             permuted_shift energy_distance 7.635 0.224  7.332 8.065      7.629               1.001                              0.5                                        1.0                             0.000                           0.030                              0.4
+glutamatergic-neuron             permuted_shift             mse 0.455 0.018  0.430 0.487      0.441               1.030                              0.8                                        1.0                             0.029                           0.039                              0.1
+glutamatergic-neuron             permuted_shift   pearson_delta 0.070 0.083 -0.086 0.175      0.000                 NaN                              0.2                                        1.0                            -0.085                           0.096                              0.0
+glutamatergic-neuron      permuted_shift_binned energy_distance 6.260 0.328  5.803 6.761      7.629               0.821                              0.0                                        1.0                            -0.229                           0.066                              1.8
+glutamatergic-neuron      permuted_shift_binned             mse 0.351 0.021  0.321 0.385      0.441               0.796                              0.0                                        1.0                            -0.273                           0.081                              1.6
+glutamatergic-neuron      permuted_shift_binned   pearson_delta 0.459 0.070  0.350 0.555      0.000                 NaN                              0.0                                        1.0                            -0.920                           0.263                              1.3
+glutamatergic-neuron            wrong_cell_type energy_distance 3.776 0.074  3.657 3.896      7.629               0.495                              0.0                                        1.0                            -1.076                           0.043                              3.0
+glutamatergic-neuron            wrong_cell_type             mse 0.222 0.005  0.215 0.229      0.441               0.503                              0.0                                        1.0                            -1.071                           0.046                              4.0
+glutamatergic-neuron            wrong_cell_type   pearson_delta 0.723 0.005  0.716 0.731      0.000                 NaN                              0.0                                        1.0                            -2.862                           0.073                              2.0
+
+== decision matrix
+                                                    0               1               2                      3                      4                5                6                           7                           8
+floor                                      no_change  permuted_shift  permuted_shift  permuted_shift_binned  permuted_shift_binned  wrong_cell_type  wrong_cell_type  oracle_permuted_true_shift  oracle_permuted_true_shift
+semantics                                    current            pool         replace                   pool                replace             pool          replace                        pool                     replace
+info_class                                  existing   training_only   training_only          training_only          training_only    training_only    training_only          solution_dependent          solution_dependent
+n_method_metric_query_cells                       24              24              24                     24                     24               24               24                          24                          24
+violations_below_floor_at_seed_mean                5               3               3                      3                      8                3               13                           3                           9
+violation_rate                                 0.208           0.125           0.125                  0.125                  0.333            0.125            0.542                       0.125                       0.375
+violations_in_any_seed                             5               3               5                      4                     12                3               13                           4                          13
+worst_scaled_score                            -6.051           -3.62           -3.62                 -3.514                 -3.514           -1.055           -1.429                      -3.199                      -3.199
+max_seed_sd_of_scaled_score                      0.0           0.214           0.214                  0.694                  0.694             0.03            0.046                       0.631                       0.663
+median_seed_sd_of_scaled_score                   0.0           0.019            0.03                   0.01                  0.073              0.0            0.014                       0.009                       0.112
+no_change_position_min                           0.0           0.011          -0.085                    0.0                  -0.92              0.0           -2.862                         0.0                      -1.356
+no_change_position_max                           0.0           0.345           0.345                   0.36                   0.36            0.709            0.709                       0.405                       0.405
+min_frac_seeds_floor_worse_than_no_change        NaN             0.2             0.2                    0.0                    0.0              0.0              0.0                         0.0                         0.0
+n_query_metric_with_floor_identity_switch          0               4               0                      1                      0                0                0                           2                           0
+n_degenerate_scalings                              0               0               0                      0                      0                0                0                           0                           0
+
+== aggregated scores by reference option
+ method_id                                       mean_shift  ct_mean_shift  ridge_expression  ridge_composition
+aggregate floor                      semantics                                                                
+clipped   no_change                  current         0.367          0.521             0.192              0.069
+          oracle_permuted_true_shift pool            0.371          0.596             0.308              0.185
+                                     replace         0.251          0.467             0.156              0.116
+          permuted_shift             pool            0.373          0.587             0.293              0.171
+                                     replace         0.364          0.580             0.278              0.160
+          permuted_shift_binned      pool            0.370          0.583             0.287              0.165
+                                     replace         0.288          0.503             0.152              0.097
+          wrong_cell_type            pool            0.367          0.664             0.411              0.295
+                                     replace         0.100          0.412             0.230              0.226
+unclipped no_change                  current        -1.276          0.521             0.192              0.052
+          oracle_permuted_true_shift pool           -0.568          0.596             0.308              0.174
+                                     replace        -0.691          0.463             0.054             -0.141
+          permuted_shift             pool           -0.683          0.587             0.293              0.159
+                                     replace        -0.692          0.580             0.278              0.139
+          permuted_shift_binned      pool           -0.680          0.583             0.287              0.153
+                                     replace        -0.764          0.503             0.128             -0.049
+          wrong_cell_type            pool            0.077          0.664             0.411              0.279
+                                     replace        -0.222          0.362            -0.165             -0.441
+
+== ranks
+ method_id                                       mean_shift  ct_mean_shift  ridge_expression  ridge_composition
+aggregate floor                      semantics                                                                
+clipped   no_change                  current             2              1                 3                  4
+          oracle_permuted_true_shift pool                2              1                 3                  4
+                                     replace             2              1                 3                  4
+          permuted_shift             pool                2              1                 3                  4
+                                     replace             2              1                 3                  4
+          permuted_shift_binned      pool                2              1                 3                  4
+                                     replace             2              1                 3                  4
+          wrong_cell_type            pool                3              1                 2                  4
+                                     replace             4              1                 2                  3
+unclipped no_change                  current             4              1                 2                  3
+          oracle_permuted_true_shift pool                4              1                 2                  3
+                                     replace             4              1                 2                  3
+          permuted_shift             pool                4              1                 2                  3
+                                     replace             4              1                 2                  3
+          permuted_shift_binned      pool                4              1                 2                  3
+                                     replace             4              1                 2                  3
+          wrong_cell_type            pool                4              1                 2                  3
+                                     replace             3              1                 2                  4
+
+== permutation null summary
+           dataset_id          candidate_id       metric_id   n   mean     sd    q025  median   q975     min    max
+           astrocyte        permuted_shift energy_distance 500 2.8682 0.3118  2.3151  2.8429 3.5212  1.9918 4.1093
+           astrocyte        permuted_shift             mse 500 0.1716 0.0159  0.1418  0.1706 0.2043  0.1282 0.2280
+           astrocyte        permuted_shift   pearson_delta 500 0.0288 0.1020 -0.1733  0.0319 0.2355 -0.2670 0.3139
+           astrocyte permuted_shift_binned energy_distance 500 2.7141 0.3553  2.0748  2.7203 3.4572  1.7885 3.8868
+           astrocyte permuted_shift_binned             mse 500 0.1689 0.0190  0.1328  0.1691 0.2051  0.1168 0.2260
+           astrocyte permuted_shift_binned   pearson_delta 500 0.1114 0.1099 -0.1134  0.1148 0.3071 -0.2312 0.4004
+glutamatergic-neuron        permuted_shift energy_distance 500 7.6202 0.3161  7.0284  7.6150 8.2575  6.7178 8.5178
+glutamatergic-neuron        permuted_shift             mse 500 0.4509 0.0218  0.4065  0.4509 0.4964  0.3909 0.5192
+glutamatergic-neuron        permuted_shift   pearson_delta 500 0.0846 0.0927 -0.1100  0.0874 0.2679 -0.2130 0.3316
+glutamatergic-neuron permuted_shift_binned energy_distance 500 6.2206 0.2772  5.6807  6.2218 6.7167  5.3479 6.9131
+glutamatergic-neuron permuted_shift_binned             mse 500 0.3509 0.0177  0.3145  0.3519 0.3827  0.2904 0.3929
+glutamatergic-neuron permuted_shift_binned   pearson_delta 500 0.4606 0.0575  0.3566  0.4571 0.5797  0.3230 0.6532
+
+== methods vs unbinned permutation null
+           dataset_id       metric_id         method_id   value  null_mean  null_sd  z_better_than_null  n_null_at_least_as_good  empirical_p_better_than_null
+           astrocyte energy_distance         no_change  2.2088     2.8682   0.3118              2.1150                        6                        0.0140
+           astrocyte energy_distance        mean_shift 10.5178     2.8682   0.3118            -24.5330                      500                        1.0000
+           astrocyte energy_distance     ct_mean_shift  1.3134     2.8682   0.3118              4.9864                        0                        0.0020
+           astrocyte energy_distance  ridge_expression  2.1426     2.8682   0.3118              2.3271                        5                        0.0120
+           astrocyte energy_distance ridge_composition  2.2174     2.8682   0.3118              2.0873                        6                        0.0140
+           astrocyte             mse         no_change  0.1130     0.1716   0.0159              3.6825                        0                        0.0020
+           astrocyte             mse        mean_shift  0.7655     0.1716   0.0159            -37.3182                      500                        1.0000
+           astrocyte             mse     ct_mean_shift  0.0773     0.1716   0.0159              5.9245                        0                        0.0020
+           astrocyte             mse  ridge_expression  0.1090     0.1716   0.0159              3.9294                        0                        0.0020
+           astrocyte             mse ridge_composition  0.1133     0.1716   0.0159              3.6615                        0                        0.0020
+           astrocyte   pearson_delta         no_change  0.0000     0.0288   0.1020             -0.2820                      312                        0.6248
+           astrocyte   pearson_delta        mean_shift  0.2790     0.0288   0.1020              2.4549                        3                        0.0080
+           astrocyte   pearson_delta     ct_mean_shift  0.6368     0.0288   0.1020              5.9639                        0                        0.0020
+           astrocyte   pearson_delta  ridge_expression  0.2217     0.0288   0.1020              1.8924                       15                        0.0319
+           astrocyte   pearson_delta ridge_composition -0.0870     0.0288   0.1020             -1.1351                      436                        0.8723
+glutamatergic-neuron energy_distance         no_change  7.6292     7.6202   0.3161             -0.0285                      257                        0.5150
+glutamatergic-neuron energy_distance        mean_shift  2.5257     7.6202   0.3161             16.1163                        0                        0.0020
+glutamatergic-neuron energy_distance     ct_mean_shift  4.5222     7.6202   0.3161              9.8003                        0                        0.0020
+glutamatergic-neuron energy_distance  ridge_expression  6.5519     7.6202   0.3161              3.3794                        0                        0.0020
+glutamatergic-neuron energy_distance ridge_composition  7.5136     7.6202   0.3161              0.3372                      176                        0.3533
+glutamatergic-neuron             mse         no_change  0.4414     0.4509   0.0218              0.4402                      162                        0.3253
+glutamatergic-neuron             mse        mean_shift  0.2612     0.4509   0.0218              8.7231                        0                        0.0020
+glutamatergic-neuron             mse     ct_mean_shift  0.2411     0.4509   0.0218              9.6466                        0                        0.0020
+glutamatergic-neuron             mse  ridge_expression  0.3623     0.4509   0.0218              4.0777                        0                        0.0020
+glutamatergic-neuron             mse ridge_composition  0.4306     0.4509   0.0218              0.9362                       83                        0.1677
+glutamatergic-neuron   pearson_delta         no_change  0.0000     0.0846   0.0927             -0.9128                      417                        0.8343
+glutamatergic-neuron   pearson_delta        mean_shift  0.7809     0.0846   0.0927              7.5159                        0                        0.0020
+glutamatergic-neuron   pearson_delta     ct_mean_shift  0.8089     0.0846   0.0927              7.8177                        0                        0.0020
+glutamatergic-neuron   pearson_delta  ridge_expression  0.5098     0.0846   0.0927              4.5895                        0                        0.0020
+glutamatergic-neuron   pearson_delta ridge_composition  0.3621     0.0846   0.0927              2.9953                        0                        0.0020
+
+== theory check
+                                                                                                           0                                                                  1
+dataset_id                                           whole_brain_atlas_test__astrocyte__Thalamus__Isocortex  whole_brain_atlas_test__glutamatergic-neuron__Thalamus__Isocortex
+n_genes                                                                                                 128                                                                128
+delta_sq_norm_over_G                                                                                 0.1088                                                             0.0679
+cross_term_2_mean_a_mean_delta                                                                       0.0012                                                            -0.0013
+predicted_excess_mse_no_clipping                                                                     0.1099                                                             0.0666
+predicted_excess_mse_with_clipping_population_means                                                  0.0587                                                             0.0097
+with_clipping__realized_shift_sq_norm_over_G                                                          0.059                                                             0.0379
+with_clipping__cross_term_2_a_dot_r_over_G                                                          -0.0003                                                            -0.0282
+measured_excess_mse_null_mean_minus_no_change                                                        0.0586                                                             0.0096
+true_shift_sq_norm_over_G                                                                            0.1104                                                              0.435
+delta_l2                                                                                             3.7314                                                             2.9475
+true_shift_l2                                                                                        3.7598                                                              7.462
+realized_shift_l2_after_clipping                                                                     2.9439                                                             2.7004
+expected_null_sd_of_pearson_1_over_sqrt_G_minus_1                                                    0.0887                                                             0.0887
+corr_abs_delta_with_source_expression                                                                0.1001                                                             0.4092
+corr_abs_true_shift_with_source_expression                                                           0.4303                                                             0.5067

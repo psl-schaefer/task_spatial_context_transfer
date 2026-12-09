@@ -1,0 +1,9 @@
+check,n_problems,detail
+duplicated_keys,0,
+nonfinite_values_among_succeeded,0,
+runs_not_succeeded,24,"{""('cellina', 'not_run_gpu_required')"":6,""('spatialprop', 'not_run_gpu_required')"":6,""('steamboat', 'not_run_gpu_required')"":6,""('wrong_context_shift', 'unavailable')"":6}"
+metrics_without_direction,0,
+missing_or_duplicated_control_scores,0,
+invalid_control_ordering,0,
+degenerate_scaling_denominator,0,
+negative_reference_not_strictly_positive (relative % undefined there),2,"[{'group': ('whole_brain_atlas_test__astrocyte__Thalamus__Isocortex', 'log_median', 'pearson_delta'), 'negative': 0.0}, {'group': ('whole_brain_atlas_test__glutamatergic-neuron__Thalamus__Isocortex', 'log_median', 'pearson_delta'), 'negative': 0.0}]"

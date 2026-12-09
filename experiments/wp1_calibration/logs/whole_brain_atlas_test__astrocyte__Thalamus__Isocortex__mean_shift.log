@@ -1,0 +1,6 @@
+$ /root/projects/bioinformatics/Hackathons/task_spatial_context_transfer/experiments/wp1_calibration/scripts/../../../.venv/bin/python /root/projects/bioinformatics/Hackathons/task_spatial_context_transfer/src/methods/mean_shift/script.py --input_train /root/projects/bioinformatics/Hackathons/task_spatial_context_transfer/experiments/wp1_calibration/data/whole_brain_atlas_test__astrocyte__Thalamus__Isocortex/train.anndata.zarr --input_test /root/projects/bioinformatics/Hackathons/task_spatial_context_transfer/experiments/wp1_calibration/data/whole_brain_atlas_test__astrocyte__Thalamus__Isocortex/test.anndata.zarr --output /root/projects/bioinformatics/Hackathons/task_spatial_context_transfer/experiments/wp1_calibration/predictions/whole_brain_atlas_test__astrocyte__Thalamus__Isocortex/mean_shift/prediction.anndata.zarr
+# exit=0 runtime_s=1.845
+--- stdout
+
+--- stderr
+

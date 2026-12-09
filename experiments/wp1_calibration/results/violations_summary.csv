@@ -1,0 +1,7 @@
+dataset_id,metric_id,n_methods,n_worse_point_estimate,n_worse_consistently,n_indistinguishable,max_severity_scaled_units
+whole_brain_atlas_test__astrocyte__Thalamus__Isocortex,energy_distance,4,2,2,0,3.8054437802290324
+whole_brain_atlas_test__astrocyte__Thalamus__Isocortex,mse,4,2,2,0,6.0509353304709235
+whole_brain_atlas_test__astrocyte__Thalamus__Isocortex,pearson_delta,4,1,1,0,0.09095357096970247
+whole_brain_atlas_test__glutamatergic-neuron__Thalamus__Isocortex,energy_distance,4,0,0,0,0.0
+whole_brain_atlas_test__glutamatergic-neuron__Thalamus__Isocortex,mse,4,0,0,0,0.0
+whole_brain_atlas_test__glutamatergic-neuron__Thalamus__Isocortex,pearson_delta,4,0,0,0,0.0

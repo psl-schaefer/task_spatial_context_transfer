@@ -1,0 +1,46 @@
+"label","value","severity"
+"Metric 'energy_distance' % outside range",0,0
+"Metric 'energy_distance' worst score % outside range",0,0
+"Metric 'energy_distance' best score % outside range",0,0
+"Worst 'energy_distance' score for 'ct_mean_shift'",1,0
+"Best 'energy_distance' score for 'ct_mean_shift'",1,0
+"Worst 'energy_distance' score for 'mean_shift'",1,0
+"Best 'energy_distance' score for 'mean_shift'",1,0
+"Worst 'energy_distance' score for 'no_change'",1,0
+"Best 'energy_distance' score for 'no_change'",1,0
+"Worst 'energy_distance' score for 'ridge_composition'",1,0
+"Best 'energy_distance' score for 'ridge_composition'",1,0
+"Worst 'energy_distance' score for 'ridge_expression'",1,0
+"Best 'energy_distance' score for 'ridge_expression'",1,0
+"Worst 'energy_distance' score for 'technical_duplicate'",1,0
+"Best 'energy_distance' score for 'technical_duplicate'",1,0
+"Metric 'mse' % outside range",0,0
+"Metric 'mse' worst score % outside range",0,0
+"Metric 'mse' best score % outside range",0,0
+"Worst 'mse' score for 'ct_mean_shift'",1,0
+"Best 'mse' score for 'ct_mean_shift'",1,0
+"Worst 'mse' score for 'mean_shift'",1,0
+"Best 'mse' score for 'mean_shift'",1,0
+"Worst 'mse' score for 'no_change'",1,0
+"Best 'mse' score for 'no_change'",1,0
+"Worst 'mse' score for 'ridge_composition'",1,0
+"Best 'mse' score for 'ridge_composition'",1,0
+"Worst 'mse' score for 'ridge_expression'",1,0
+"Best 'mse' score for 'ridge_expression'",1,0
+"Worst 'mse' score for 'technical_duplicate'",1,0
+"Best 'mse' score for 'technical_duplicate'",1,0
+"Metric 'pearson_delta' % outside range",0,0
+"Metric 'pearson_delta' worst score % outside range",0,0
+"Metric 'pearson_delta' best score % outside range",0,0
+"Worst 'pearson_delta' score for 'ct_mean_shift'",1,0
+"Best 'pearson_delta' score for 'ct_mean_shift'",1,0
+"Worst 'pearson_delta' score for 'mean_shift'",1,0
+"Best 'pearson_delta' score for 'mean_shift'",1,0
+"Worst 'pearson_delta' score for 'no_change'",1,0
+"Best 'pearson_delta' score for 'no_change'",1,0
+"Worst 'pearson_delta' score for 'ridge_composition'",1,0
+"Best 'pearson_delta' score for 'ridge_composition'",1,0
+"Worst 'pearson_delta' score for 'ridge_expression'",1,0
+"Best 'pearson_delta' score for 'ridge_expression'",1,0
+"Worst 'pearson_delta' score for 'technical_duplicate'",1,0
+"Best 'pearson_delta' score for 'technical_duplicate'",1,0
