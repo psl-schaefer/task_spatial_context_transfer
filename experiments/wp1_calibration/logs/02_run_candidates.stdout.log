@@ -1,0 +1,95 @@
+-- whole_brain_atlas_test__astrocyte__Thalamus__Isocortex permuted_shift seed=0: energy_distance=2.8542, mse=0.1710, pearson_delta=0.0028
+-- whole_brain_atlas_test__astrocyte__Thalamus__Isocortex permuted_shift seed=1: energy_distance=2.9058, mse=0.1677, pearson_delta=0.0336
+-- whole_brain_atlas_test__astrocyte__Thalamus__Isocortex permuted_shift seed=2: energy_distance=3.0910, mse=0.1787, pearson_delta=-0.0437
+-- whole_brain_atlas_test__astrocyte__Thalamus__Isocortex permuted_shift seed=3: energy_distance=2.7720, mse=0.1786, pearson_delta=-0.0562
+-- whole_brain_atlas_test__astrocyte__Thalamus__Isocortex permuted_shift seed=4: energy_distance=2.9995, mse=0.1670, pearson_delta=0.0664
+-- whole_brain_atlas_test__astrocyte__Thalamus__Isocortex permuted_shift seed=5: energy_distance=2.5678, mse=0.1617, pearson_delta=0.0766
+-- whole_brain_atlas_test__astrocyte__Thalamus__Isocortex permuted_shift seed=6: energy_distance=2.8728, mse=0.1736, pearson_delta=-0.0078
+-- whole_brain_atlas_test__astrocyte__Thalamus__Isocortex permuted_shift seed=7: energy_distance=2.9150, mse=0.1796, pearson_delta=-0.0510
+-- whole_brain_atlas_test__astrocyte__Thalamus__Isocortex permuted_shift seed=8: energy_distance=2.6991, mse=0.1577, pearson_delta=0.1045
+-- whole_brain_atlas_test__astrocyte__Thalamus__Isocortex permuted_shift seed=9: energy_distance=2.8765, mse=0.1646, pearson_delta=0.0891
+-- whole_brain_atlas_test__astrocyte__Thalamus__Isocortex permuted_shift_binned seed=0: energy_distance=2.9742, mse=0.1860, pearson_delta=0.0443
+-- whole_brain_atlas_test__astrocyte__Thalamus__Isocortex permuted_shift_binned seed=1: energy_distance=3.4734, mse=0.2046, pearson_delta=-0.1197
+-- whole_brain_atlas_test__astrocyte__Thalamus__Isocortex permuted_shift_binned seed=2: energy_distance=3.4958, mse=0.2167, pearson_delta=-0.1816
+-- whole_brain_atlas_test__astrocyte__Thalamus__Isocortex permuted_shift_binned seed=3: energy_distance=2.7117, mse=0.1663, pearson_delta=0.1261
+-- whole_brain_atlas_test__astrocyte__Thalamus__Isocortex permuted_shift_binned seed=4: energy_distance=2.2164, mse=0.1291, pearson_delta=0.3354
+-- whole_brain_atlas_test__astrocyte__Thalamus__Isocortex permuted_shift_binned seed=5: energy_distance=2.7053, mse=0.1736, pearson_delta=0.1080
+-- whole_brain_atlas_test__astrocyte__Thalamus__Isocortex permuted_shift_binned seed=6: energy_distance=2.4252, mse=0.1595, pearson_delta=0.1501
+-- whole_brain_atlas_test__astrocyte__Thalamus__Isocortex permuted_shift_binned seed=7: energy_distance=2.6461, mse=0.1725, pearson_delta=0.1147
+-- whole_brain_atlas_test__astrocyte__Thalamus__Isocortex permuted_shift_binned seed=8: energy_distance=2.8315, mse=0.1765, pearson_delta=0.0744
+-- whole_brain_atlas_test__astrocyte__Thalamus__Isocortex permuted_shift_binned seed=9: energy_distance=2.9859, mse=0.1836, pearson_delta=0.0146
+-- whole_brain_atlas_test__astrocyte__Thalamus__Isocortex wrong_cell_type seed=0: energy_distance=6.1910, mse=0.3694, pearson_delta=0.2690
+-- whole_brain_atlas_test__astrocyte__Thalamus__Isocortex wrong_cell_type seed=1: energy_distance=6.1735, mse=0.3709, pearson_delta=0.2639
+-- whole_brain_atlas_test__astrocyte__Thalamus__Isocortex wrong_cell_type seed=2: energy_distance=6.3176, mse=0.3796, pearson_delta=0.2620
+-- whole_brain_atlas_test__astrocyte__Thalamus__Isocortex wrong_cell_type seed=3: energy_distance=6.2193, mse=0.3725, pearson_delta=0.2611
+-- whole_brain_atlas_test__astrocyte__Thalamus__Isocortex wrong_cell_type seed=4: energy_distance=6.3048, mse=0.3786, pearson_delta=0.2638
+-- whole_brain_atlas_test__astrocyte__Thalamus__Isocortex wrong_cell_type seed=5: energy_distance=6.2817, mse=0.3770, pearson_delta=0.2647
+-- whole_brain_atlas_test__astrocyte__Thalamus__Isocortex wrong_cell_type seed=6: energy_distance=6.3121, mse=0.3813, pearson_delta=0.2627
+-- whole_brain_atlas_test__astrocyte__Thalamus__Isocortex wrong_cell_type seed=7: energy_distance=6.1252, mse=0.3691, pearson_delta=0.2631
+-- whole_brain_atlas_test__astrocyte__Thalamus__Isocortex wrong_cell_type seed=8: energy_distance=6.2081, mse=0.3706, pearson_delta=0.2699
+-- whole_brain_atlas_test__astrocyte__Thalamus__Isocortex wrong_cell_type seed=9: energy_distance=6.3993, mse=0.3835, pearson_delta=0.2609
+-- whole_brain_atlas_test__astrocyte__Thalamus__Isocortex wrong_context_shift: UNAVAILABLE (dataset has no annotated context other than source and target; wrong-context control cannot be built)
+-- whole_brain_atlas_test__astrocyte__Thalamus__Isocortex oracle_permuted_true_shift seed=0: energy_distance=3.2912, mse=0.2056, pearson_delta=-0.0436
+-- whole_brain_atlas_test__astrocyte__Thalamus__Isocortex oracle_permuted_true_shift seed=1: energy_distance=3.0411, mse=0.1892, pearson_delta=0.0401
+-- whole_brain_atlas_test__astrocyte__Thalamus__Isocortex oracle_permuted_true_shift seed=2: energy_distance=3.9820, mse=0.2318, pearson_delta=-0.1935
+-- whole_brain_atlas_test__astrocyte__Thalamus__Isocortex oracle_permuted_true_shift seed=3: energy_distance=3.6783, mse=0.2053, pearson_delta=-0.0518
+-- whole_brain_atlas_test__astrocyte__Thalamus__Isocortex oracle_permuted_true_shift seed=4: energy_distance=3.1209, mse=0.1750, pearson_delta=0.1116
+-- whole_brain_atlas_test__astrocyte__Thalamus__Isocortex oracle_permuted_true_shift seed=5: energy_distance=2.9723, mse=0.1859, pearson_delta=0.0492
+-- whole_brain_atlas_test__astrocyte__Thalamus__Isocortex oracle_permuted_true_shift seed=6: energy_distance=2.1206, mse=0.1411, pearson_delta=0.2771
+-- whole_brain_atlas_test__astrocyte__Thalamus__Isocortex oracle_permuted_true_shift seed=7: energy_distance=2.9888, mse=0.1797, pearson_delta=0.0985
+-- whole_brain_atlas_test__astrocyte__Thalamus__Isocortex oracle_permuted_true_shift seed=8: energy_distance=2.7124, mse=0.1689, pearson_delta=0.1369
+-- whole_brain_atlas_test__astrocyte__Thalamus__Isocortex oracle_permuted_true_shift seed=9: energy_distance=3.6061, mse=0.2138, pearson_delta=-0.0939
+-- whole_brain_atlas_test__glutamatergic-neuron__Thalamus__Isocortex permuted_shift seed=0: energy_distance=7.5728, mse=0.4535, pearson_delta=0.0740
+-- whole_brain_atlas_test__glutamatergic-neuron__Thalamus__Isocortex permuted_shift seed=1: energy_distance=7.8190, mse=0.4759, pearson_delta=-0.0288
+-- whole_brain_atlas_test__glutamatergic-neuron__Thalamus__Isocortex permuted_shift seed=2: energy_distance=7.8617, mse=0.4701, pearson_delta=0.0047
+-- whole_brain_atlas_test__glutamatergic-neuron__Thalamus__Isocortex permuted_shift seed=3: energy_distance=7.6631, mse=0.4528, pearson_delta=0.0880
+-- whole_brain_atlas_test__glutamatergic-neuron__Thalamus__Isocortex permuted_shift seed=4: energy_distance=7.6394, mse=0.4541, pearson_delta=0.0636
+-- whole_brain_atlas_test__glutamatergic-neuron__Thalamus__Isocortex permuted_shift seed=5: energy_distance=7.3321, mse=0.4300, pearson_delta=0.1750
+-- whole_brain_atlas_test__glutamatergic-neuron__Thalamus__Isocortex permuted_shift seed=6: energy_distance=7.4652, mse=0.4439, pearson_delta=0.1395
+-- whole_brain_atlas_test__glutamatergic-neuron__Thalamus__Isocortex permuted_shift seed=7: energy_distance=7.4918, mse=0.4382, pearson_delta=0.1315
+-- whole_brain_atlas_test__glutamatergic-neuron__Thalamus__Isocortex permuted_shift seed=8: energy_distance=7.4425, mse=0.4416, pearson_delta=0.1361
+-- whole_brain_atlas_test__glutamatergic-neuron__Thalamus__Isocortex permuted_shift seed=9: energy_distance=8.0653, mse=0.4873, pearson_delta=-0.0857
+-- whole_brain_atlas_test__glutamatergic-neuron__Thalamus__Isocortex permuted_shift_binned seed=0: energy_distance=6.4817, mse=0.3645, pearson_delta=0.4156
+-- whole_brain_atlas_test__glutamatergic-neuron__Thalamus__Isocortex permuted_shift_binned seed=1: energy_distance=6.6395, mse=0.3737, pearson_delta=0.3858
+-- whole_brain_atlas_test__glutamatergic-neuron__Thalamus__Isocortex permuted_shift_binned seed=2: energy_distance=5.8029, mse=0.3213, pearson_delta=0.5550
+-- whole_brain_atlas_test__glutamatergic-neuron__Thalamus__Isocortex permuted_shift_binned seed=3: energy_distance=6.1658, mse=0.3555, pearson_delta=0.4467
+-- whole_brain_atlas_test__glutamatergic-neuron__Thalamus__Isocortex permuted_shift_binned seed=4: energy_distance=5.9457, mse=0.3315, pearson_delta=0.5283
+-- whole_brain_atlas_test__glutamatergic-neuron__Thalamus__Isocortex permuted_shift_binned seed=5: energy_distance=6.0076, mse=0.3308, pearson_delta=0.5292
+-- whole_brain_atlas_test__glutamatergic-neuron__Thalamus__Isocortex permuted_shift_binned seed=6: energy_distance=5.9674, mse=0.3325, pearson_delta=0.5201
+-- whole_brain_atlas_test__glutamatergic-neuron__Thalamus__Isocortex permuted_shift_binned seed=7: energy_distance=6.7608, mse=0.3848, pearson_delta=0.3499
+-- whole_brain_atlas_test__glutamatergic-neuron__Thalamus__Isocortex permuted_shift_binned seed=8: energy_distance=6.3414, mse=0.3558, pearson_delta=0.4450
+-- whole_brain_atlas_test__glutamatergic-neuron__Thalamus__Isocortex permuted_shift_binned seed=9: energy_distance=6.4895, mse=0.3641, pearson_delta=0.4171
+-- whole_brain_atlas_test__glutamatergic-neuron__Thalamus__Isocortex wrong_cell_type seed=0: energy_distance=3.7304, mse=0.2182, pearson_delta=0.7275
+-- whole_brain_atlas_test__glutamatergic-neuron__Thalamus__Isocortex wrong_cell_type seed=1: energy_distance=3.8048, mse=0.2241, pearson_delta=0.7208
+-- whole_brain_atlas_test__glutamatergic-neuron__Thalamus__Isocortex wrong_cell_type seed=2: energy_distance=3.6571, mse=0.2152, pearson_delta=0.7306
+-- whole_brain_atlas_test__glutamatergic-neuron__Thalamus__Isocortex wrong_cell_type seed=3: energy_distance=3.7046, mse=0.2173, pearson_delta=0.7279
+-- whole_brain_atlas_test__glutamatergic-neuron__Thalamus__Isocortex wrong_cell_type seed=4: energy_distance=3.8354, mse=0.2262, pearson_delta=0.7191
+-- whole_brain_atlas_test__glutamatergic-neuron__Thalamus__Isocortex wrong_cell_type seed=5: energy_distance=3.8962, mse=0.2294, pearson_delta=0.7159
+-- whole_brain_atlas_test__glutamatergic-neuron__Thalamus__Isocortex wrong_cell_type seed=6: energy_distance=3.8527, mse=0.2259, pearson_delta=0.7182
+-- whole_brain_atlas_test__glutamatergic-neuron__Thalamus__Isocortex wrong_cell_type seed=7: energy_distance=3.7473, mse=0.2200, pearson_delta=0.7255
+-- whole_brain_atlas_test__glutamatergic-neuron__Thalamus__Isocortex wrong_cell_type seed=8: energy_distance=3.7353, mse=0.2193, pearson_delta=0.7255
+-- whole_brain_atlas_test__glutamatergic-neuron__Thalamus__Isocortex wrong_cell_type seed=9: energy_distance=3.8005, mse=0.2225, pearson_delta=0.7221
+-- whole_brain_atlas_test__glutamatergic-neuron__Thalamus__Isocortex wrong_context_shift: UNAVAILABLE (dataset has no annotated context other than source and target; wrong-context control cannot be built)
+-- whole_brain_atlas_test__glutamatergic-neuron__Thalamus__Isocortex oracle_permuted_true_shift seed=0: energy_distance=3.8590, mse=0.2959, pearson_delta=0.6146
+-- whole_brain_atlas_test__glutamatergic-neuron__Thalamus__Isocortex oracle_permuted_true_shift seed=1: energy_distance=4.7212, mse=0.3322, pearson_delta=0.5745
+-- whole_brain_atlas_test__glutamatergic-neuron__Thalamus__Isocortex oracle_permuted_true_shift seed=2: energy_distance=4.2852, mse=0.3098, pearson_delta=0.6005
+-- whole_brain_atlas_test__glutamatergic-neuron__Thalamus__Isocortex oracle_permuted_true_shift seed=3: energy_distance=4.9661, mse=0.3580, pearson_delta=0.5331
+-- whole_brain_atlas_test__glutamatergic-neuron__Thalamus__Isocortex oracle_permuted_true_shift seed=4: energy_distance=5.3330, mse=0.3795, pearson_delta=0.5010
+-- whole_brain_atlas_test__glutamatergic-neuron__Thalamus__Isocortex oracle_permuted_true_shift seed=5: energy_distance=5.2101, mse=0.3504, pearson_delta=0.5446
+-- whole_brain_atlas_test__glutamatergic-neuron__Thalamus__Isocortex oracle_permuted_true_shift seed=6: energy_distance=4.8502, mse=0.3391, pearson_delta=0.5571
+-- whole_brain_atlas_test__glutamatergic-neuron__Thalamus__Isocortex oracle_permuted_true_shift seed=7: energy_distance=5.4241, mse=0.3713, pearson_delta=0.5149
+-- whole_brain_atlas_test__glutamatergic-neuron__Thalamus__Isocortex oracle_permuted_true_shift seed=8: energy_distance=4.9476, mse=0.3724, pearson_delta=0.5132
+-- whole_brain_atlas_test__glutamatergic-neuron__Thalamus__Isocortex oracle_permuted_true_shift seed=9: energy_distance=4.6045, mse=0.2946, pearson_delta=0.6224
+
+contract checks: 794 run, 0 failed
+dataset_id                                                         candidate_id                status     
+whole_brain_atlas_test__astrocyte__Thalamus__Isocortex             oracle_permuted_true_shift  succeeded      30
+                                                                   permuted_shift              succeeded      30
+                                                                   permuted_shift_binned       succeeded      30
+                                                                   wrong_cell_type             succeeded      30
+                                                                   wrong_context_shift         unavailable     3
+whole_brain_atlas_test__glutamatergic-neuron__Thalamus__Isocortex  oracle_permuted_true_shift  succeeded      30
+                                                                   permuted_shift              succeeded      30
+                                                                   permuted_shift_binned       succeeded      30
+                                                                   wrong_cell_type             succeeded      30
+                                                                   wrong_context_shift         unavailable     3

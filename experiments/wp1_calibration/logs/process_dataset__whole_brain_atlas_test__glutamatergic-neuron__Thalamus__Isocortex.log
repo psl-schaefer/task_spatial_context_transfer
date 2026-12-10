@@ -1,0 +1,9 @@
+$ /root/projects/bioinformatics/Hackathons/task_spatial_context_transfer/experiments/wp1_calibration/scripts/../../../.venv/bin/python /root/projects/bioinformatics/Hackathons/task_spatial_context_transfer/src/data_processors/process_dataset/script.py --input /root/projects/bioinformatics/Hackathons/task_spatial_context_transfer/resources_test/common/whole_brain_atlas_test/dataset.anndata.zarr --query_id glutamatergic-neuron__Thalamus__Isocortex --output_train /root/projects/bioinformatics/Hackathons/task_spatial_context_transfer/experiments/wp1_calibration/data/whole_brain_atlas_test__glutamatergic-neuron__Thalamus__Isocortex/train.anndata.zarr --output_test /root/projects/bioinformatics/Hackathons/task_spatial_context_transfer/experiments/wp1_calibration/data/whole_brain_atlas_test__glutamatergic-neuron__Thalamus__Isocortex/test.anndata.zarr --output_solution /root/projects/bioinformatics/Hackathons/task_spatial_context_transfer/experiments/wp1_calibration/data/whole_brain_atlas_test__glutamatergic-neuron__Thalamus__Isocortex/solution.anndata.zarr
+# exit=0 runtime_s=3.414
+--- stdout
+>> Loading common dataset from /root/projects/bioinformatics/Hackathons/task_spatial_context_transfer/resources_test/common/whole_brain_atlas_test/dataset.anndata.zarr
+>> Building Task 1 query whole_brain_atlas_test__glutamatergic-neuron__Thalamus__Isocortex (glutamatergic neuron: Thalamus -> Isocortex)
+>> Writing train (2,265), test (2,043), solution (1,816)
+
+--- stderr
+

@@ -1,0 +1,4 @@
+data/
+predictions/
+scores/
+__pycache__/

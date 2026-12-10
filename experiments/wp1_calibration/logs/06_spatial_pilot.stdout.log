@@ -1,0 +1,91 @@
+whole_brain_atlas_test__astrocyte__Thalamus__Isocortex: 84 shuffle classes, median size 6, 15 singleton classes
+whole_brain_atlas_test__glutamatergic-neuron__Thalamus__Isocortex: 84 shuffle classes, median size 17, 3 singleton classes
+
+== G1 shuffle invariance
+           dataset_id         method_id       metric_id  original  shuffled_mean  max_abs_change  frac_rows_changed  max_abs_change_relative
+           astrocyte     ct_mean_shift energy_distance  1.313440       1.321562        0.018133           0.872630                 0.013806
+           astrocyte     ct_mean_shift             mse  0.077276       0.077276        0.000000           0.872630                 0.000000
+           astrocyte     ct_mean_shift   pearson_delta  0.636798       0.636798        0.000000           0.872630                 0.000000
+           astrocyte        mean_shift energy_distance 10.517762      10.496853        0.032771           0.872630                 0.003116
+           astrocyte        mean_shift             mse  0.765490       0.765490        0.000000           0.872630                 0.000000
+           astrocyte        mean_shift   pearson_delta  0.279040       0.279040        0.000000           0.872630                 0.000000
+           astrocyte         no_change energy_distance  2.208775       2.212351        0.019675           0.872630                 0.008908
+           astrocyte         no_change             mse  0.112958       0.112958        0.000000           0.872630                 0.000000
+           astrocyte         no_change   pearson_delta  0.000000       0.000000        0.000000           0.872630                      NaN
+           astrocyte ridge_composition energy_distance  2.217411       2.221327        0.020030           0.872630                 0.009033
+           astrocyte ridge_composition             mse  0.113293       0.113293        0.000000           0.872630                 0.000000
+           astrocyte ridge_composition   pearson_delta -0.086974      -0.086974        0.000000           0.872630                 0.000000
+           astrocyte  ridge_expression energy_distance  2.142638       2.145388        0.018779           0.872630                 0.008764
+           astrocyte  ridge_expression             mse  0.109030       0.109030        0.000000           0.872630                 0.000000
+           astrocyte  ridge_expression   pearson_delta  0.221695       0.221695        0.000000           0.872630                 0.000000
+glutamatergic-neuron     ct_mean_shift energy_distance  4.522226       4.522226        0.000000           0.959692                 0.000000
+glutamatergic-neuron     ct_mean_shift             mse  0.241121       0.241121        0.000000           0.959692                 0.000000
+glutamatergic-neuron     ct_mean_shift   pearson_delta  0.808883       0.808883        0.000000           0.959692                 0.000000
+glutamatergic-neuron        mean_shift energy_distance  2.525689       2.525689        0.000000           0.959692                 0.000000
+glutamatergic-neuron        mean_shift             mse  0.261209       0.261209        0.000000           0.959692                 0.000000
+glutamatergic-neuron        mean_shift   pearson_delta  0.780922       0.780922        0.000000           0.959692                 0.000000
+glutamatergic-neuron         no_change energy_distance  7.629208       7.629208        0.000000           0.959692                 0.000000
+glutamatergic-neuron         no_change             mse  0.441370       0.441370        0.000000           0.959692                 0.000000
+glutamatergic-neuron         no_change   pearson_delta  0.000000       0.000000        0.000000           0.959692                      NaN
+glutamatergic-neuron ridge_composition energy_distance  7.513589       7.513589        0.000000           0.959692                 0.000000
+glutamatergic-neuron ridge_composition             mse  0.430580       0.430580        0.000000           0.959692                 0.000000
+glutamatergic-neuron ridge_composition   pearson_delta  0.362089       0.362089        0.000000           0.959692                 0.000000
+glutamatergic-neuron  ridge_expression energy_distance  6.551945       6.551945        0.000000           0.959692                 0.000000
+glutamatergic-neuron  ridge_expression             mse  0.362251       0.362251        0.000000           0.959692                 0.000000
+glutamatergic-neuron  ridge_expression   pearson_delta  0.509797       0.509797        0.000000           0.959692                 0.000000
+
+== G2 anchor-dependent variance share
+           dataset_id         method_id  anchor_dependent_variance_share  rms_anchor_effect  rms_total_deviation
+           astrocyte         no_change                          0.00000            0.00000              0.45280
+           astrocyte        mean_shift                          0.00000            0.00000              0.14071
+           astrocyte     ct_mean_shift                          0.00000            0.00000              0.41393
+           astrocyte  ridge_expression                          0.00222            0.02099              0.44537
+           astrocyte ridge_composition                          0.00063            0.01130              0.45153
+glutamatergic-neuron         no_change                          0.00000            0.00000              0.46426
+glutamatergic-neuron        mean_shift                          0.00000            0.00000              0.27467
+glutamatergic-neuron     ct_mean_shift                          0.00000            0.00000              0.43751
+glutamatergic-neuron  ridge_expression                          0.03783            0.08722              0.44845
+glutamatergic-neuron ridge_composition                          0.01137            0.04941              0.46340
+
+== G3 anchor-effect correlation
+           dataset_id         method_id  k_local_target_cells  anchor_effect_correlation  null_mean  null_sd  null_q975  empirical_p_one_sided  n_rows  n_unique_anchors
+           astrocyte         no_change                     1                        NaN        NaN      NaN        NaN                    NaN     654               143
+           astrocyte         no_change                     5                        NaN        NaN      NaN        NaN                    NaN     654               143
+           astrocyte         no_change                    10                        NaN        NaN      NaN        NaN                    NaN     654               143
+           astrocyte         no_change                    20                        NaN        NaN      NaN        NaN                    NaN     654               143
+           astrocyte        mean_shift                     1                        NaN        NaN      NaN        NaN                    NaN     654               143
+           astrocyte        mean_shift                     5                        NaN        NaN      NaN        NaN                    NaN     654               143
+           astrocyte        mean_shift                    10                        NaN        NaN      NaN        NaN                    NaN     654               143
+           astrocyte        mean_shift                    20                        NaN        NaN      NaN        NaN                    NaN     654               143
+           astrocyte     ct_mean_shift                     1                        NaN        NaN      NaN        NaN                    NaN     654               143
+           astrocyte     ct_mean_shift                     5                        NaN        NaN      NaN        NaN                    NaN     654               143
+           astrocyte     ct_mean_shift                    10                        NaN        NaN      NaN        NaN                    NaN     654               143
+           astrocyte     ct_mean_shift                    20                        NaN        NaN      NaN        NaN                    NaN     654               143
+           astrocyte  ridge_expression                     1                     0.0083     0.0002   0.0094     0.0193                 0.1856     654               143
+           astrocyte  ridge_expression                     5                     0.0249    -0.0004   0.0092     0.0183                 0.0020     654               143
+           astrocyte  ridge_expression                    10                     0.0346    -0.0003   0.0098     0.0188                 0.0020     654               143
+           astrocyte  ridge_expression                    20                     0.0344    -0.0003   0.0088     0.0175                 0.0020     654               143
+           astrocyte ridge_composition                     1                     0.0033     0.0006   0.0087     0.0169                 0.3772     654               143
+           astrocyte ridge_composition                     5                     0.0089     0.0005   0.0082     0.0171                 0.1457     654               143
+           astrocyte ridge_composition                    10                     0.0217    -0.0002   0.0088     0.0159                 0.0080     654               143
+           astrocyte ridge_composition                    20                     0.0117     0.0003   0.0084     0.0155                 0.0878     654               143
+glutamatergic-neuron         no_change                     1                        NaN        NaN      NaN        NaN                    NaN    2043               347
+glutamatergic-neuron         no_change                     5                        NaN        NaN      NaN        NaN                    NaN    2043               347
+glutamatergic-neuron         no_change                    10                        NaN        NaN      NaN        NaN                    NaN    2043               347
+glutamatergic-neuron         no_change                    20                        NaN        NaN      NaN        NaN                    NaN    2043               347
+glutamatergic-neuron        mean_shift                     1                        NaN        NaN      NaN        NaN                    NaN    2043               347
+glutamatergic-neuron        mean_shift                     5                        NaN        NaN      NaN        NaN                    NaN    2043               347
+glutamatergic-neuron        mean_shift                    10                        NaN        NaN      NaN        NaN                    NaN    2043               347
+glutamatergic-neuron        mean_shift                    20                        NaN        NaN      NaN        NaN                    NaN    2043               347
+glutamatergic-neuron     ct_mean_shift                     1                        NaN        NaN      NaN        NaN                    NaN    2043               347
+glutamatergic-neuron     ct_mean_shift                     5                        NaN        NaN      NaN        NaN                    NaN    2043               347
+glutamatergic-neuron     ct_mean_shift                    10                        NaN        NaN      NaN        NaN                    NaN    2043               347
+glutamatergic-neuron     ct_mean_shift                    20                        NaN        NaN      NaN        NaN                    NaN    2043               347
+glutamatergic-neuron  ridge_expression                     1                     0.0083     0.0002   0.0055     0.0105                 0.0719    2043               347
+glutamatergic-neuron  ridge_expression                     5                     0.0120    -0.0001   0.0061     0.0114                 0.0220    2043               347
+glutamatergic-neuron  ridge_expression                    10                     0.0140    -0.0003   0.0064     0.0124                 0.0160    2043               347
+glutamatergic-neuron  ridge_expression                    20                     0.0164     0.0001   0.0060     0.0117                 0.0060    2043               347
+glutamatergic-neuron ridge_composition                     1                     0.0102     0.0004   0.0052     0.0107                 0.0399    2043               347
+glutamatergic-neuron ridge_composition                     5                     0.0092    -0.0005   0.0058     0.0110                 0.0459    2043               347
+glutamatergic-neuron ridge_composition                    10                     0.0143     0.0004   0.0059     0.0130                 0.0200    2043               347
+glutamatergic-neuron ridge_composition                    20                     0.0099     0.0002   0.0060     0.0109                 0.0399    2043               347
