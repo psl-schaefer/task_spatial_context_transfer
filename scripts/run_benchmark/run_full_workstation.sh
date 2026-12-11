@@ -12,6 +12,7 @@ set -uo pipefail
 
 REPO_ROOT=$(git rev-parse --show-toplevel)
 cd "$REPO_ROOT"
+git submodule update --init --recursive
 
 export PATH="$HOME/.pixi/bin:$HOME/.local/bin:/run/wrappers/bin:/run/current-system/sw/bin:$PATH"
 export LD_LIBRARY_PATH="/run/opengl-driver/lib${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
