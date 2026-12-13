@@ -168,6 +168,7 @@ def render_html(
     dataset_labels: dict,
     task_info: dict,
     warnings: list,
+    notes: list = (),
 ) -> str:
     metrics = [m["name"] for m in metric_meta if m["name"] in long_df["metric"].unique()]
     arrow = {m["name"]: "↑" if m.get("maximize") else "↓" for m in metric_meta}
@@ -230,6 +231,11 @@ def render_html(
   </table>
   <p class='note'>Values shown as scaled (raw).</p>
 </details>""")
+
+    notes_block = (
+        "<h2>Notes</h2><ul class='note'>" + "".join(f"<li>{html.escape(n)}</li>" for n in notes) + "</ul>"
+        if notes else ""
+    )
 
     warning_items = "".join(f"<li>{html.escape(w)}</li>" for w in warnings)
     warnings_block = (
@@ -315,6 +321,7 @@ summary {{ cursor: pointer; font-size: 14px; padding: 4px 0; color: var(--text-p
 </tbody>
 </table>
 <p class="note">Metric columns show the mean scaled score across datasets; ↑/↓ marks the raw metric's direction. Scaled scores can fall outside [0, 1]; cell color is clamped to that range.</p>
+{notes_block}
 
 <h2>Per-dataset results</h2>
 {''.join(dataset_sections)}
@@ -356,6 +363,7 @@ def render_markdown(
     metric_meta: list,
     task_info: dict,
     warnings: list,
+    notes: list = (),
 ) -> str:
     metrics = [m["name"] for m in metric_meta if m["name"] in long_df["metric"].unique()]
     arrow = {m["name"]: "↑" if m.get("maximize") else "↓" for m in metric_meta}
@@ -374,6 +382,11 @@ def render_markdown(
         cells = " | ".join(fmt(row.get(m, math.nan)) for m in metrics)
         lines.append(f"| {int(row['rank'])} | {label} | {fmt(row['overall_score'])} | {cells} |")
     lines.append("")
+    if notes:
+        lines.append("## Notes")
+        lines.append("")
+        lines += [f"- {n}" for n in notes]
+        lines.append("")
 
     # Per-study tables: group datasets by study prefix (text before the first '__').
     long_df = long_df.copy()
@@ -412,6 +425,8 @@ def main():
     parser.add_argument("--output-csv", type=Path, default=None)
     parser.add_argument("--output-md", type=Path, default=None)
     parser.add_argument("--control-spread-epsilon", type=float, default=CONTROL_SPREAD_EPSILON_DEFAULT)
+    parser.add_argument("--note", action="append", default=[],
+                        help="Free-text note shown under the overall ranking (repeatable), e.g. run provenance.")
     args = parser.parse_args()
 
     report_dir = args.report_dir or args.run_dir / "report"
@@ -445,7 +460,7 @@ def main():
     output_html.parent.mkdir(parents=True, exist_ok=True)
     output_html.write_text(render_html(
         table, long_df, method_labels, controls, data["metric_info"],
-        dataset_labels, data["task_info"], warnings,
+        dataset_labels, data["task_info"], warnings, args.note,
     ))
     print(f"wrote {output_html}")
 
@@ -455,7 +470,7 @@ def main():
     if args.output_md:
         args.output_md.write_text(render_markdown(
             table, long_df, method_labels, controls, data["metric_info"],
-            data["task_info"], warnings,
+            data["task_info"], warnings, args.note,
         ))
         print(f"wrote {args.output_md}")
 
