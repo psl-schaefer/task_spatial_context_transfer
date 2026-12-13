@@ -59,11 +59,14 @@ def build_long_scores(results: list, all_metrics: set, warnings: list) -> pd.Dat
         succeeded = entry.get("succeeded", False)
         if not succeeded:
             warnings.append(f"run failed: {dataset} / {method}")
-        names = entry.get("metric_names") or []
-        values = entry.get("metric_values") or []
-        for metric, value in zip(names, values):
+        reported = dict(zip(entry.get("metric_names") or [], entry.get("metric_values") or []))
+        # Emit a row for every known metric, even ones this run did not report.
+        # A failed run reports no metrics at all; without these rows it would drop
+        # out of the mean instead of counting as the worst control (scaled 0).
+        for metric in sorted(all_metrics | set(reported)):
+            value = reported.get(metric)
             raw = float(value) if succeeded and isinstance(value, (int, float)) else math.nan
-            if succeeded and raw != raw:
+            if succeeded and raw != raw and metric in reported:
                 warnings.append(f"missing metric value: {dataset} / {method} / {metric}")
             rows.append({
                 "dataset": dataset,
